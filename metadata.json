@@ -1,0 +1,6 @@
+{
+  "name": "ViGo — Gestion d'auto-école",
+  "description": "Logiciel complet de gestion d'auto-école en français et en arabe : candidats, examens, planning, comptabilité, moniteurs, véhicules, tests du code et sauvegardes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
